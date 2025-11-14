@@ -1,0 +1,39 @@
+.enem-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.enem-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.row-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.enem-item .label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.enem-bar {
+  background: var(--card-bg, #f4f4f8);
+  height: 12px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.enem-bar-fill {
+  height: 100%;
+  border-radius: 8px;
+  background: linear-gradient(90deg, var(--p-rose), var(--p-lilac));
+  transition: width 0.3s ease;
+}

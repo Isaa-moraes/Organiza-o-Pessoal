@@ -1,0 +1,22 @@
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.page {
+  padding: 30px;
+}
+
+input, select {
+  background: #FFF8E8;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #EEDDF7;
+  outline: none;
+  color: #6D6D6D;
+}
+
+input:focus, select:focus {
+  border-color: #D9EAFB;
+  background: white;
+}

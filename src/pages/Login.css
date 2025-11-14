@@ -1,0 +1,4 @@
+.login-wrap { height:100vh; display:flex; align-items:center; justify-content:center; padding:20px }
+.login-card { width:360px; background:var(--card); padding:24px; border-radius:16px; box-shadow:var(--shadow); border:1px solid var(--border) }
+.login-card h2{ margin-bottom:10px }
+.login-card input{ margin-bottom:10px }

@@ -1,0 +1,10 @@
+.status-select {
+  padding:8px 10px;
+  border-radius:10px;
+  border:none;
+  font-weight:700;
+  cursor:pointer;
+}
+.status-not_started{ background: linear-gradient(90deg,var(--p-rose), #FFDCE6) }
+.status-in_progress{ background: linear-gradient(90deg,var(--p-rose), var(--p-lilac)) }
+.status-done{ background: linear-gradient(90deg,var(--p-mint), #DFFEEB) }

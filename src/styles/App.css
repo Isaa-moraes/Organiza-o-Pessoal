@@ -1,0 +1,18 @@
+/* App.css */
+:root {
+  --p-rose: #f3c4f3;
+  --p-lilac: #e7d8ff;
+  --lavender: #c4b5f3;
+  --card: #fff;
+  --border: #eee;
+  --muted: #999;
+  --radius: 12px;
+  --shadow: 0 2px 8px rgba(0,0,0,0.1);
+  --white: #fff;
+  --card-bg: #f9f9fb;
+}
+body {
+  margin:0;
+  font-family: sans-serif;
+  background:#fafafa;
+}

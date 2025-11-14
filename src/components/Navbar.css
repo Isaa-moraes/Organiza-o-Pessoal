@@ -1,0 +1,65 @@
+/* NAVBAR PASTEL */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  background: linear-gradient(90deg, var(--p-lilac), var(--p-rose));
+  color: white;
+  border-radius: 0 0 18px 18px;
+  box-shadow: var(--shadow);
+  gap: 12px;
+}
+
+/* Esquerda */
+.nav-left {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.nav-title {
+  font-weight: 800;
+  font-size: 1.1rem;
+  letter-spacing: 0.3px;
+}
+
+.nav-sub {
+  font-size: 0.9rem;
+  opacity: 0.95;
+  font-weight: 600;
+  color: #6D6D6D;
+}
+
+/* Botões / links */
+.nav-links {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.nav-button-ghost {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.25);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.nav-button-ghost:hover {
+  background: rgba(255,255,255,0.12);
+}
+
+/* RESPONSIVO */
+@media (max-width: 760px) {
+  .nav-sub {
+    display: none;
+  }
+
+  .nav-links button {
+    padding: 6px 8px;
+  }
+}

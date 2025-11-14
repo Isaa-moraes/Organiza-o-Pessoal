@@ -1,0 +1,131 @@
+/* ======= CORES GERAIS (tons pastéis suaves) ======= */
+:root {
+  --bg: #faf7ff;
+  --card: #ffffffcc;
+  --card-strong: #ffffffee;
+  --border: #e6e0f5;
+  --text: #3c305c;
+  --text-light: #6d5f99;
+  --pink: #f7b3d3;
+  --pink-strong: #f38bbd;
+  --soft: #e9e3ff;
+  --soft-hover: #d9d2ff;
+}
+
+/* ======= CONTAINER GERAL ======= */
+.container {
+  width: 100%;
+  max-width: 1180px;
+  margin: 30px auto;
+  padding: 10px;
+}
+
+/* ======= TITULOS ======= */
+.h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.muted {
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+/* ======= CARDS ======= */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  padding: 18px;
+  border-radius: 16px;
+  backdrop-filter: blur(4px);
+  box-shadow: 0 4px 8px #00000010;
+}
+
+/* ======= INPUTS ======= */
+.input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--soft);
+  font-size: 0.95rem;
+  outline: none;
+  color: var(--text);
+}
+
+.input:focus {
+  border-color: var(--pink);
+}
+
+/* ======= BOTÕES ======= */
+.btn {
+  padding: 9px 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.btn-soft {
+  background: var(--soft);
+  color: var(--text);
+}
+
+.btn-soft:hover {
+  background: var(--soft-hover);
+}
+
+.btn-pink {
+  background: var(--pink);
+  color: #ffffff;
+}
+
+.btn-pink:hover {
+  background: var(--pink-strong);
+}
+
+/* ======= GRID DO DASHBOARD ======= */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 20px;
+}
+
+@media (max-width: 920px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ======= LISTA DE HÁBITOS ======= */
+.habits-list label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--soft);
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  margin-bottom: 6px;
+  transition: 0.2s;
+}
+
+.habits-list label:hover {
+  background: var(--soft-hover);
+}
+
+/* ======= MINI CARDS ======= */
+.mini-card {
+  padding: 14px;
+  background: var(--card-strong);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
